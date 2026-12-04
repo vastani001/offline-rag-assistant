@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Private documents
+data/documents/
+data/vector_store/
+data/
+
+# Downloaded models and weights
+models/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
